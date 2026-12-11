@@ -1,0 +1,11 @@
+,pred_airplane,pred_automobile,pred_bird,pred_cat,pred_deer,pred_dog,pred_frog,pred_horse,pred_ship,pred_truck
+true_airplane,8,0,1,0,0,0,0,0,1,0
+true_automobile,0,10,0,0,0,0,0,0,0,0
+true_bird,0,0,9,0,0,0,1,0,0,0
+true_cat,0,0,2,5,1,2,0,0,0,0
+true_deer,0,0,0,0,10,0,0,0,0,0
+true_dog,0,0,1,1,0,8,0,0,0,0
+true_frog,0,0,1,1,0,0,7,1,0,0
+true_horse,0,0,0,0,0,0,0,10,0,0
+true_ship,0,1,0,0,0,0,0,0,9,0
+true_truck,0,1,0,0,0,0,0,0,0,9

@@ -1,0 +1,11 @@
+dataset_index,true_class,condition,top1,top2,top3,correct
+1368,cat,A,bird (0.2303),deer (0.2281),dog (0.2275),False
+1368,cat,B,dog (0.2333),cat (0.2253),bird (0.2223),False
+2081,cat,A,bird (0.2295),deer (0.2244),cat (0.2224),False
+2081,cat,B,cat (0.2257),dog (0.2196),bird (0.2136),True
+2428,frog,A,horse (0.2198),cat (0.2187),bird (0.2175),False
+2428,frog,B,cat (0.2244),dog (0.2213),horse (0.2090),False
+2879,airplane,A,ship (0.2493),airplane (0.2478),bird (0.2258),False
+2879,airplane,B,airplane (0.2678),ship (0.2548),bird (0.2194),True
+2987,automobile,A,automobile (0.2391),truck (0.2358),airplane (0.2107),True
+2987,automobile,B,truck (0.2386),automobile (0.2380),ship (0.2105),False

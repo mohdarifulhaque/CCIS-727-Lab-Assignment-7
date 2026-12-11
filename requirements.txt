@@ -1,0 +1,17 @@
+torch>=2.1
+torchvision>=0.16
+numpy
+pandas
+matplotlib
+Pillow
+ftfy
+regex
+tqdm
+reportlab
+jupyter
+nbconvert
+ipykernel
+nbformat
+# Official OpenAI CLIP code (model loading, tokenizer, preprocessing):
+git+https://github.com/openai/CLIP.git
+# If git installs are not possible, the PyPI package `openai-clip` packages the same repository code.
